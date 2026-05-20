@@ -1,0 +1,87 @@
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Your Name — Portfolio</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container">
+        <h1 class="logo">Your Name</h1>
+        <nav>
+          <a href="#about">About</a>
+          <a href="#projects">Work</a>
+          <a href="#contact">Contact</a>
+          <button id="theme-toggle" aria-label="Toggle theme">🌙</button>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero container" id="about">
+        <div class="hero-content">
+          <h2>Hi, I'm <span class="name">Your Name</span></h2>
+          <p class="lead">A concise one-line description of what you do — developer, designer, photographer, etc.</p>
+          <p>Replace this text with a short bio. Mention skills, focus areas, and what you're looking for.</p>
+          <p><a class="cta" href="#projects">See my work</a></p>
+        </div>
+        <div class="hero-image">
+          <img alt="Portrait placeholder" src="https://source.unsplash.com/collection/895539/400x400" />
+        </div>
+      </section>
+
+      <section class="container projects" id="projects">
+        <h3>Selected Projects</h3>
+        <div class="grid">
+          <article class="card">
+            <img src="https://source.unsplash.com/collection/190727/800x600" alt="Project image" />
+            <h4>Project One</h4>
+            <p>Short description of the project, your role, tech used and outcome.</p>
+            <p><a href="#">View</a></p>
+          </article>
+
+          <article class="card">
+            <img src="https://source.unsplash.com/collection/190728/800x600" alt="Project image" />
+            <h4>Project Two</h4>
+            <p>Short description of the project, your role, tech used and outcome.</p>
+            <p><a href="#">View</a></p>
+          </article>
+
+          <article class="card">
+            <img src="https://source.unsplash.com/collection/190726/800x600" alt="Project image" />
+            <h4>Project Three</h4>
+            <p>Short description of the project, your role, tech used and outcome.</p>
+            <p><a href="#">View</a></p>
+          </article>
+        </div>
+      </section>
+
+      <section class="container contact" id="contact">
+        <h3>Contact</h3>
+        <p>If you'd like to work together, email me at <a href="mailto:you@example.com">you@example.com</a> or fill the form below.</p>
+        <form class="contact-form" action="mailto:you@example.com" method="post" enctype="text/plain">
+          <label>
+            Your name
+            <input type="text" name="name" placeholder="Your name" />
+          </label>
+          <label>
+            Message
+            <textarea name="message" placeholder="Say hi..."></textarea>
+          </label>
+          <button type="submit">Send</button>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <small>© <span id="year"></span> Your Name — Built with a simple template.</small>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
